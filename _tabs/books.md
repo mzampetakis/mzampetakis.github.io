@@ -8,7 +8,9 @@ order: 5
 This page lists the book I have read over time and are related to SW engineering (directly or indirectly 😉).
 This list helps me to keep track of the books I 've read in the past and also easily recall them when needed.
 
-* [Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones](https://www.amazon.com/Atomic-Habits-Proven-Build-Break/dp/0735211299) 👈
+* [The Psychology of Software Teams](hhttps://www.amazon.com/Psychology-Software-Teams-Cat-Hicks/dp/1032963387/) 👈
+* [Beyond Cracking the Coding Interview](https://www.amazon.de/-/en/Beyond-Cracking-Coding-Interview-Successfully/dp/195570600X)
+* [Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones](https://www.amazon.com/Atomic-Habits-Proven-Build-Break/dp/0735211299)
 * [Cloud Native Go: Building Reliable Services in Unreliable Environments](https://www.amazon.com/Cloud-Native-Go-Unreliable-Environments/dp/1492076333)
 * [Building Microservices: Designing Fine-Grained Systems](https://www.amazon.com/Building-Microservices-Designing-Fine-Grained-Systems/dp/1491950358)
 * [Software Engineering at Google](https://www.amazon.com/Software-Engineering-Google-Lessons-Programming/dp/1492082791)
@@ -23,5 +25,5 @@ This list helps me to keep track of the books I 've read in the past and also ea
 
 Next in the list of books that I am planning to read:
 
-* [Beyond Cracking the Coding Interview](https://www.amazon.de/-/en/Beyond-Cracking-Coding-Interview-Successfully/dp/195570600X)
 * [Building Microservices: Designing Fine-Grained Systems 1st Edition](https://www.amazon.com/Building-Microservices-Designing-Fine-Grained-Systems/dp/1491950358)
+* [Domain-Driven Design: Tackling Complexity in the Heart of Software](https://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software/dp/0321125215/)
